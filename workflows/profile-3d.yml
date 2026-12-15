@@ -15,8 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
-          # 비공개 기여까지 세려면 read:user 권한의 개인 토큰을 시크릿 PROFILE_TOKEN으로 등록
-          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
       - name: Commit & Push
         run: |
