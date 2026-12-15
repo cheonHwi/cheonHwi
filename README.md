@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E8B57,100:3CB371&height=180&section=header&text=cheonHwi&fontSize=50&fontColor=ffffff" />
+<h2>Hi, I'm 천휘 👋</h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=2E8B57&center=true&vCenter=true&width=600&lines=Full-stack+Developer+%40+LCA+Platform;RBAC+%C2%B7+MCP+%C2%B7+On-premise+Delivery;Building+tools+that+ship+faster" />
 
@@ -31,11 +31,6 @@
 ### 📊 GitHub
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=cheonHwi&show_icons=true&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cheonHwi&layout=compact&hide_border=true" />
-
 <img src="https://streak-stats.demolab.com?user=cheonHwi&hide_border=true" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=cheonHwi&theme=minimal&hide_border=true" />
 
 </div>
