@@ -43,7 +43,7 @@
 ### 📊 GitHub
 <div align="center">
 
-<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" />
+<img width="100%" src="./profile-3d-contrib/profile-night-green.svg" />
 
 <img src="https://streak-stats.demolab.com?user=cheonHwi&hide_border=true&theme=tokyonight" />
 
