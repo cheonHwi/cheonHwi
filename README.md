@@ -48,7 +48,4 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cheonHwi/cheonHwi/output/github-snake.svg" />
   <img alt="contribution snake" src="https://raw.githubusercontent.com/cheonHwi/cheonHwi/output/github-snake.svg" />
 </picture>
-
-<img src="https://streak-stats.demolab.com?user=cheonHwi&hide_border=true&theme=tokyonight" />
-
 </div>
